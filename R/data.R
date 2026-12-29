@@ -20,8 +20,13 @@ party_post <- function(pid3, lean) {
   out <- rep("Nonpartisan", length(pid3))
   out[pid3 %in% 1 | (!pid3 %in% 1:2 & lean %in% 1)] <- "Democrat"
   out[pid3 %in% 2 | (!pid3 %in% 1:2 & lean %in% 2)] <- "Republican"
-  out[is.na(pid3)] <- NA_character_
+  needs_lean <- pid3 %in% 3:4
+  out[is.na(pid3) | (needs_lean & is.na(lean))] <- NA_character_
   out
+}
+
+strict_party <- function(pid3) {
+  ifelse(pid3 == 1, "Democrat", ifelse(pid3 == 2, "Republican", "Nonpartisan"))
 }
 
 support_score <- function(x, categories) {
@@ -37,12 +42,8 @@ read_data <- function(path = "data/raw/cces2018.csv") {
   stopifnot(all(d$teamweight[d$matched == 1] > 0))
   d$party_pre <- party_pre(d$pid7)
   d$party_post <- party_post(d$CC18_421a, d$CC18_421b)
-  d$strict_pre <- ifelse(d$pid3 %in% 1, "Democrat", ifelse(
-    d$pid3 %in% 2, "Republican", "Nonpartisan"
-  ))
-  d$strict_post <- ifelse(d$CC18_421a %in% 1, "Democrat", ifelse(
-    d$CC18_421a %in% 2, "Republican", "Nonpartisan"
-  ))
+  d$strict_pre <- strict_party(clean_codes(d$pid3, 1:5, c(8, 9)))
+  d$strict_post <- strict_party(clean_codes(d$CC18_421a, 1:4, c(8, 9, -1)))
   d$highway <- clean_codes(d$UCMpareto, 1:2, c(8, 9))
   d$lower_plan <- 100 * (d$highway == 2)
   d$highway_eligible <- d$party_pre %in% c("Democrat", "Republican")

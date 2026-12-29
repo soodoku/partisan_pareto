@@ -34,7 +34,8 @@ testthat::test_that("income routing follows contemporaneous party including lean
   testthat::expect_equal(
     as.integer(table(d$income_arm[d$party_post %in% "Republican"])), c(203L, 203L)
   )
-  testthat::expect_equal(sum(d$party_post %in% "Nonpartisan"), 141L)
+  testthat::expect_equal(sum(d$party_post %in% "Nonpartisan"), 140L)
+  testthat::expect_equal(sum(d$income_assigned & is.na(d$party_post)), 1L)
   testthat::expect_true(any(d$party_pre != d$party_post, na.rm = TRUE))
 })
 
@@ -44,4 +45,13 @@ testthat::test_that("public data contain only documented numeric columns", {
   testthat::expect_setequal(names(d), c("row_id", "matched", dictionary$variable))
   testthat::expect_true(all(vapply(d, is.numeric, logical(1))))
   testthat::expect_false(any(grepl("caseid|email|ipaddress|zip|starttime|endtime", names(d))))
+})
+
+testthat::test_that("unobserved identification stays distinct from an explicit neither", {
+  d <- read_data(file.path(root, "data/raw/cces2018.csv"))
+  testthat::expect_identical(is.na(d$strict_post), d$tookpost != 2)
+  testthat::expect_equal(
+    party_post(rep(3, 4), c(3, 8, 98, 99)),
+    c("Nonpartisan", "Nonpartisan", NA, NA)
+  )
 })

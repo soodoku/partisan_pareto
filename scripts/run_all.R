@@ -8,6 +8,8 @@ d <- read_data()
 parties <- c("Democrat", "Republican")
 all_income <- d[d$income_assigned, ]
 income <- all_income[all_income$party_post %in% parties, ]
+# The appendix includes all participants without a recorded side, including skips.
+nonpartisans <- all_income[!all_income$party_post %in% parties, ]
 flow <- data.frame(
   stage = c(
     "Full delivery", "Matched delivery", "Highway eligible", "Highway observed",
@@ -17,7 +19,7 @@ flow <- data.frame(
   n = c(
     nrow(d), sum(d$matched), sum(d$highway_eligible), sum(!is.na(d$highway)),
     sum(d$highway_eligible & is.na(d$highway)), nrow(all_income), nrow(income),
-    sum(all_income$party_post == "Nonpartisan"), sum(income$matched),
+    nrow(nonpartisans), sum(income$matched),
     sum(income$party_post == "Democrat"), sum(income$party_post == "Republican")
   )
 )
@@ -100,7 +102,6 @@ save_table(
 save_table(as.data.frame(with(d, table(matched, tookpost))), "completion")
 save_table(as.data.frame(with(d, table(CC18_421a, CC18_421b, income_arm))), "income_routing")
 
-nonpartisans <- all_income[all_income$party_post == "Nonpartisan", ]
 save_table(contrast(nonpartisans, "income_support", group = "reference_party"), "nonpartisans")
 
 balance <- list()

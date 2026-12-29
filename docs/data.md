@@ -18,6 +18,10 @@ The supplied team weight is present exactly for the matched sample. It is positi
 - Income support: `25 * (5 - UCMincrease)` for responses 1–5. Binary support is responses 1–2; binary opposition is 4–5. Missing codes never count as opposition.
 - Jobs support: `20 * (6 - UCMjobs)` for responses 1–6. Code 8 is skipped and excluded from both means and observed denominators. `UCMjobstreat=1` indicates the Black-advantage version.
 
+In the income appendix and sample flow, “nonpartisans” means participants without a recorded partisan side. Of 141 such participants, 124 answered neither, 16 were unsure and one skipped the leaning question. The party transition table groups unsure answers with nonpartisans in both waves and excludes the skipped lean from the count of changes. A blank post-election party can mean either a skipped lean or no post-election interview. Use `tookpost` to distinguish them. Direct identifiers keep their reported party even when the leaning question was not asked.
+
+In `tabs/highway.csv`, the estimate, counts of successes and completion bounds refer to the smaller Williams plan (code 2). The primary table reports the complementary Smith share (code 1).
+
 Generated sample counts and assignments are in `tabs/sample_flow.csv`, `completion.csv`, `income_routing.csv`, and `party_transition.csv`. The raw extract is an immutable input to the normal build; cleaning creates in-memory columns.
 
 ## Reproduction
