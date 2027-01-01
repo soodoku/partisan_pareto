@@ -1,6 +1,6 @@
 # Pareto Partisan follow-up
 
-Would voters give up part of their own side’s raise to reduce the other side’s raise? [Read the working proposal](ms/main.pdf), [review the questionnaire](questionnaire/questionnaire.md), or open [the browser preview](web/index.html) locally. The preview lets reviewers choose a version. It saves no answers, assigns no real partners and makes no payments. The [November proposal](original/proposal.pdf) and its source files remain unchanged. Its archived image script assumes the original proposal location one level below the repository root.
+Would voters give up part of their own side’s raise to reduce the other side’s raise? [Read the working proposal](ms/main.pdf), [review the questionnaire](questionnaire/questionnaire.md), or [try the interactive survey](https://gsood.com/partisan_pareto/followup/). A [local copy](web/index.html) works offline. The preview lets reviewers choose a version. It saves no answers, assigns no real partners and makes no payments. The [November proposal](original/proposal.pdf) and its source files remain unchanged. Its archived image script assumes the original proposal location one level below the repository root.
 
 ## Proposed recruitment and assignment
 
@@ -28,4 +28,4 @@ Report missingness by assignment. Keep respondents regardless of recall or credi
 
 From this folder, use R with jsonlite, withr, testthat and lintr. The paper uses XeLaTeX and latexmk. Run `make check` to regenerate the review files, test assignments and wording, lint R and compile the paper. Run `make build` for just the questionnaire, codebook, quota and power tables, and browser data. Edit [the R instrument](config/instrument.R) for question changes. The 2018 analysis at the repository root runs independently.
 
-For the mobile review test, run `node tests/web.cjs` with playwright-core and its Chromium browser installed. It walks through all 28 versions, checks screening and the party reveal, and fails on external requests.
+For the mobile review test, run `node tests/web.cjs` with playwright-core and its Chromium browser installed. It walks through all 28 versions, checks screening and the party reveal, and fails on external requests. Set `SITE=https://gsood.com/partisan_pareto/followup/` to test the published copy. The site serves the contents of `web/` from `gh-pages:followup/`. Updates to the questionnaire on main require a fresh copy there.
