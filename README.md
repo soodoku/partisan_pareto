@@ -75,10 +75,10 @@ The README is generated from `docs/README.md.in` and the analysis outputs.
 ## 🔗 Adjacent Repositories
 
 - [soodoku/partisan_principled](https://github.com/soodoku/partisan_principled) — Two survey experiments on partisan affect, fair-minded opponents, and biased allies: research note and reproducible analysis.
+- [soodoku/partisan_identity](https://github.com/soodoku/partisan_identity) — The Social Construction of Partisanship
+- [soodoku/partisan_vision](https://github.com/soodoku/partisan_vision) — Partisan Bias in Simple Visual Evaluations
+- [soodoku/partisan_heads_2015](https://github.com/soodoku/partisan_heads_2015) — Replication Materials for "The Partisans in our Heads" \(Ahler and Sood, 2015\)
 - [soodoku/sophisticated_cynic](https://github.com/soodoku/sophisticated_cynic) — Is Cynicism Taken as Evidence of Political Sophistication? No.
-- [soodoku/dp_nireland](https://github.com/soodoku/dp_nireland) — Replication Data And Scripts for How Can You Think That?: Deliberation and the Learning of Opposing Arguments
-- [soodoku/partisan_campaigns](https://github.com/soodoku/partisan_campaigns) — Coming to Dislike Your Opponents
-- [soodoku/prospect_theory](https://github.com/soodoku/prospect_theory) — Replication materials
 
 _Powered by [Adjacent](https://github.com/gojiplus/adjacent)_
 
