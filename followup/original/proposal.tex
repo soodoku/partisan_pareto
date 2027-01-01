@@ -1,0 +1,372 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{mathpazo}
+\usepackage[T1]{fontenc}
+\usepackage{booktabs,tabularx,graphicx,enumitem,array}
+\usepackage[hidelinks]{hyperref}
+\usepackage{titlesec}
+\titleformat{\section}{\large\bfseries}{\thesection}{0.6em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{0.6em}{}
+\setlist{nosep,leftmargin=1.4em}
+\setlength{\parskip}{0.45em}
+\setlength{\parindent}{0pt}
+\newcommand{\learn}[1]{\par\noindent\textbf{What we learn.} #1\par}
+\newcommand{\design}[1]{\par\noindent\textbf{Design.} #1\par}
+\newcommand{\readout}[1]{\par\noindent\textbf{How to read it.} #1\par}
+
+\title{Pareto Partisan: Next Studies\\[0.3em]\large A proposal for discussion}
+\author{Gaurav Sood \and Alexander G. Theodoridis}
+\date{November 2026 --- draft}
+
+\begin{document}
+\maketitle
+
+\section*{Summary}
+In the 2018 CCES, partisans turned down plans that gave both sides more. In the
+highway question, 68\% chose the plan that gave both sides' states less but put their
+own side ahead. In the income experiment, raising the other party's gain from 3\% to
+7\%, with one's own party fixed at 5\%, cut support by 20 points on a 0--100 scale.
+
+We propose three studies to pin the result down. They answer five questions:
+\begin{enumerate}
+  \item Does the 2018 income result replicate?
+  \item Does it survive when no party gets credit for the plan?
+  \item Is it about party, or would any group label do? We compare party with an
+    arbitrary label (birth month) and with race.
+  \item What exactly do people object to: the other side gaining, the other side
+    getting ahead, or unequal treatment?
+  \item Do people give up real money to keep the other side behind?
+\end{enumerate}
+We do not try to separate spite from dislike of falling behind. Both are
+preferences over where groups rank, and our claim does not depend on which one it is.
+
+\section{The claim and the benchmark}
+\textbf{Benchmark.} If people care only about the benefits stated for each group,
+want more for their own side, and do not mind more for the other side, then
+everyone should prefer a plan that gives both sides more. This is a Pareto
+comparison over the stated material benefits.
+
+\textbf{Why it matters for democracy.} A public that turns down plans making every
+group better off because of where groups end up \emph{relative to each other} will
+pass up changes that hurt no one. Groups are placed relative to each other in the
+choice itself, not in anyone's welfare.
+
+\textbf{The objection we have to meet.} Pareto is defined over welfare, not dollars.
+If people value their group's rank, the bigger plan is not a Pareto improvement
+\emph{for them}. We take the position that preferences over group rank should not
+count when judging policy, just as we would not count a preference to keep another
+race behind. We should state this explicitly in the paper.
+
+\textbf{What still has to be ruled out}, because it would mean the 2018 result is
+not about group rank:
+\begin{itemize}
+  \item \textbf{Misreading or disbelief.} People may misread the numbers or not
+    believe them. We handle this with comprehension and credibility checks in every
+    study.
+  \item \textbf{Electoral reasoning.} If a plan helps the other party win, opposing
+    it can be strategic, not a reaction to rank. In 2018 the card named no proposer
+    (``Under a new plan released today\ldots''), so respondents could assume one.
+    Study~1 removes the author explicitly.
+  \item \textbf{Cost.} In the highway question, the bigger plan simply costs more.
+    Study~2 holds financing fixed.
+\end{itemize}
+
+\section{Study 1: Core survey}
+About 4,500 respondents. Each sees one news card in the 2018 format (same headline,
+photograph and source line) and answers the same question: ``How do you feel about
+this new plan?'', with five categories scored 0--100. The respondent's own group is
+always named first and always gets 5\%. Unless noted otherwise, cards use the
+\emph{commission wording}: ``Under a new plan released today by a nonpartisan
+commission, \ldots{} Neither party proposed the plan, and it will not be credited
+to either party.''
+
+\subsection{1A. Replication and the electoral angle}
+\learn{Whether the 2018 drop replicates, and whether it survives when no party gets
+credit. If it survives, electoral reasoning does not explain it.}
+\design{Partisans only. Opposing party's gain 3\% or 7\%, crossed with wording: the
+exact 2018 wording or the commission wording.}
+\readout{The key comparison is the 7\% versus 3\% drop under commission wording
+against the same drop under 2018 wording. We test equivalence (TOST) with a bound
+of $\pm$10 points, half the 2018 effect. If the commission drop is less than half
+the 2018-wording drop, much of the 2018 result was about credit.}
+
+\subsection{1B. The shape: gain, rank, or equality}
+\learn{What people object to. There are three possibilities: any gain for the other
+side, the other side getting ahead, or unequal treatment.}
+\design{Partisans, commission wording. The opposing party's gain is 0\%, 3\%, 5\% or
+7\%; the 3\% and 7\% cells are shared with 1A.}
+\readout{
+\begin{itemize}
+  \item Support falls steadily from 0 to 7: people dislike any gain for the other
+    side.
+  \item Support is flat from 0 to 5 and falls at 7: people dislike the other side
+    getting ahead.
+  \item Support peaks at 5: people prefer equal treatment. That is also a non-Pareto
+    preference, but a different and more defensible one.
+\end{itemize}}
+
+\subsection{1C. Party versus an arbitrary label versus race}
+\learn{Whether the drop is specific to party, appears for any group label, or
+appears for race as well. If an arbitrary label produces it, the problem is groups
+in general. If only party does, partisanship is special.}
+\design{
+\begin{itemize}
+  \item \textbf{Birth month:} all respondents, commission wording, other group's gain
+    0/3/5/7\%. Groups are people born in odd-numbered versus even-numbered months.
+    The respondent's own group comes from a birth-month question asked early in the
+    survey.
+  \item \textbf{Race:} White and Black respondents, commission wording, other group's
+    gain 3\% or 7\%. The cards add ``Both families currently earn about the same''
+    so that the other group's gain cannot be read as closing an existing gap.
+\end{itemize}}
+\readout{Compare the 7\% versus 3\% drop across party, birth month and race. The
+2018 race vignette is suggestive but does not match this design: White respondents
+were 6.3 points \emph{more} supportive when Black families gained more. That item
+moved both groups' gains and asked about vote choice, so it cannot be compared
+directly.}
+
+\subsection{1D. Who do people think wrote the plan?}
+\learn{Whether people infer that a plan paying the other party more must come from
+the other party, even when no author is named.}
+\design{All cards are followed by: ``Which party do you think is most likely behind
+this plan?'' The options are Democrats, Republicans, neither, and not sure.}
+\readout{In the 2018-wording cells, this shows whether the inferred author shifts
+toward the other party when their gain is 7\%. In the commission cells, it checks
+whether people accepted that nobody proposed the plan.}
+
+\subsection*{Study 1 cells and sample}
+{\small
+\begin{tabularx}{\textwidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}Xl@{}}
+\toprule
+Block & Eligible & Cells & Target $n$ \\
+\midrule
+Party & Partisans incl.\ leaners & Commission $\times$ \{0,3,5,7\};\newline 2018 wording $\times$ \{3,7\} & 6 $\times$ 400 = 2,400\\
+Birth month & Everyone & Commission $\times$ \{0,3,5,7\} & 4 $\times$ 300 = 1,200\\
+Race & White respondents & Commission $\times$ \{3,7\} & 2 $\times$ 300 = 600\\
+Race & Black respondents (oversample) & Commission $\times$ \{3,7\} & 2 $\times$ 150 = 300\\
+\bottomrule
+\end{tabularx}}
+
+Respondents are randomized to a block among the blocks they are eligible for, then
+to a cell. \textbf{Sample sizes.} In 2018 the outcome's standard deviation within
+arms was 26--32 (pooled 31). With 400 per cell, the 7\%-versus-3\% difference has a
+standard error of 2.2 points, so the minimum detectable effect is 6.1 points (80\%
+power, two-sided 5\% test). The 2018 effect was 20. Comparing two drops (for
+example, commission against 2018 wording) has a standard error of 3.1 and a minimum
+detectable difference of 8.7. With 300 per cell the minimum detectable effect is
+7.1; with 150 per cell (Black respondents) it is 10.0.
+
+\section{Study 2: Mechanism survey}
+About 3,100 fresh partisans. Each completes exactly one module, so modules cannot
+contaminate each other. All income cards use the commission wording.
+
+\subsection{2A. Veil, then reveal}
+\learn{How many people choose the plan giving both groups more when they do not know
+which group is theirs, and then switch to the plan giving both less once they learn
+their group would be the one behind. Every switch is a reversal inside one person's
+own answers.}
+\design{Step 1: Plan A gives Group 1 5\% and Group 2 6\%; Plan B gives Group 1 4\%
+and Group 2 3\%. A gives more to both groups, whichever is yours. Respondents
+choose. Step 2: reveal that Group 1 is the respondent's party and Group 2 the other
+party, and let them choose again. Ask which party they guessed each group was at
+step 1. $n = 600$.}
+\readout{The switch rate from A to B among those who chose A at step 1. Respondents
+who guessed the labels correctly at step 1 are analyzed separately.}
+
+\subsection{2B. Where incomes start}
+\learn{Whether people object to the other side \emph{gaining more} or to the other
+side \emph{ending up ahead}. In 2018 the two always moved together.}
+\design{A sentence before the card, either ``Today, the average [Opp] voter earns
+more than the average [Own] voter'' or the reverse, crossed with the other side's
+gain of 3\% or 7\%. $4 \times 250 = 1{,}000$.}
+\readout{
+\begin{itemize}
+  \item The drop is the same whichever side starts ahead: people react to the gains.
+  \item The drop appears mainly when the 7\% widens the other side's existing lead:
+    people react to rank.
+  \item A drop even when the 7\% only helps the other side catch up is the starkest
+    result.
+\end{itemize}}
+
+\subsection{2C. Side by side versus one at a time}
+\learn{Whether the drop depends on the other side's larger gain being set next to
+one's own.}
+\design{Income: a single card offering a choice between Plan A (own 5\%, other 7\%)
+and Plan B (own 5\%, other 3\%), $n = 300$. One-at-a-time ratings come from Study 1.
+Highway: see 2D.}
+\readout{If choosing B in the side-by-side version is much more common than the
+one-at-a-time drop implies, the effect depends on presentation.}
+
+\subsection{2D. Highway with financing fixed}
+\learn{Whether the 2018 highway result survives when the bigger plan costs
+respondents nothing extra. This removes the ``prefers less spending'' explanation.}
+\design{The 2018 Smith/Williams plans, adding: ``Both are paid from an existing
+highway fund: neither changes taxes, and money not sent to states cannot be spent on
+anything else.'' Either both plans are shown side by side (as in 2018, $n = 300$) or
+one plan is rated alone ($2 \times 150$).}
+\readout{The share choosing Williams (less for both, own side ahead). In 2018 it was
+68.5\%.}
+
+\subsection{2E. The price of staying ahead}
+\learn{How much of their own side's gain people will give up to keep the other side
+behind. This puts a size on the preference, measured in the respondent's own side's
+income.}
+\design{A price list. Each row compares Plan A (own 5\%, other 7\%) with Plan B (own
+$x$\%, other 3\%), for $x$ = 5, 4.5, 4, 3.5, 3, 2, 1. $n = 600$.}
+\readout{The price is 5 minus the lowest $x$ at which a respondent still picks B.
+Picking B at any $x < 5$ means choosing less for both sides.}
+
+\section{Study 3: Real money (Prolific)}
+About 1,000 US partisans, recruited through Prolific's party prescreen and asked
+their party again. There is no deception: partners are real participants and every
+payment is made.
+
+\subsection{3A. Ultimatum game with a computer making the offers}
+\learn{The share of people who will give up real money rather than let a person from
+the other party get more. Because a computer proposes the split, there is no
+proposer intent to punish.}
+\design{A computer offers splits of \$6 between the participant and a partner: (3,3),
+(2.5,3.5), (2,4), (1.5,4.5), (1,5), (3.5,2.5) and (4,2). For each split the
+participant accepts (both are paid) or rejects (both get \$0). The partner's type is
+randomized between participants: other party, same party, other birth-month group,
+or same birth-month group. $4 \times 250$.}
+\readout{The rejection rate for splits where the partner gets more. Rejecting (2,4)
+means choosing (0,0), which is worse for both. The key contrasts are other party
+minus same party, and other month minus same month. Their difference is the
+partisan-specific part.}
+
+\subsection{3B. Paying to cut the other's payoff}
+\learn{The price of staying ahead from 2E, with real money.}
+\design{A price list. Option A gives you \$3.00 and your partner \$4.20. Option B
+gives you $x$ and your partner \$1.80, for $x$ = 3.00, 2.70, 2.40, 2.10, 1.80, 1.50.
+The partner's type is the same as in 3A.}
+
+\textbf{Payment.} One decision from 3A or 3B is drawn at random and paid. Each
+participant is told that they are also the partner in someone else's decision and
+may receive money from it. Bonuses total at most \$6 per pair, so about \$6,000 at
+most for 1,000 participants, plus base pay. With 250 per arm and a baseline
+rejection rate near 20\%, the minimum detectable difference in rejection rates is
+about 10 percentage points.
+
+\section{Preregistered predictions}
+\begin{tabularx}{\textwidth}{@{}lX@{}}
+\toprule
+H1 & 1A, 2018 wording: support is lower at 7\% than at 3\%.\\
+H2 & 1A: the drop under commission wording is equivalent to the 2018-wording drop
+(within $\pm$10 points). A failure of equivalence in the direction of a smaller
+commission drop means credit matters.\\
+H3 & 1B: support at 7\% is below support at 5\%. We report the 0$\to$3 and 3$\to$5
+contrasts to classify the shape.\\
+H4 & 1C: the party drop is larger than the birth-month drop. The race drop is
+reported descriptively.\\
+H5 & 2A: some respondents switch from A to B after the reveal.\\
+H6 & 2D: a majority still choose Williams with financing fixed.\\
+H7 & 3A: rejection of disadvantageous splits is higher with other-party partners
+than with same-party partners.\\
+\bottomrule
+\end{tabularx}
+
+\textbf{Analysis.} Differences in means with Welch intervals, unweighted, with
+vendor-weighted versions as a robustness check. Comprehension and credibility are
+measured after the card. The primary analysis includes every respondent. Analyses
+restricted to those who answered the comprehension items correctly are secondary,
+and we report pass rates by arm because these items come after treatment.
+
+\section{Decisions we need to make}
+\begin{enumerate}
+  \item \textbf{Vendor and budget.} YouGov (comparable to 2018) or a cheaper online
+    panel for Studies 1 and 2? Study 3 needs a platform that pays bonuses, such as
+    Prolific.
+  \item \textbf{Size.} If we need to cut, we drop the 0\% cells and the Black
+    oversample first.
+  \item \textbf{News card or hypothetical label.} Keeping the 2018 news-card format
+    preserves the replication but requires a debrief saying that the plans are
+    hypothetical.
+  \item \textbf{Race wording.} Keep ``Both families currently earn about the same''?
+\item \textbf{Timing.} Field before revising the 2018 paper, or circulate the 2018
+paper now and present the new studies as a follow-up?
+\end{enumerate}
+
+\section*{Related work}
+\small
+Tajfel et al.\ (1971), the minimal-group matrices (maximum difference versus
+maximum joint profit); Solnick \& Hemenway (1998), positional concerns; Mutz \& Kim
+(2017) and Yeung \& Quek (2022), relative gains and trade; Ross \& Stillinger
+(1991), reactive devaluation; Blount (1995), lower rejection of computer-generated
+offers; Amira, Wright \& Goya-Tocchetto (2021), in-group love versus out-group
+hate; ``The cost of a divided America'' (\emph{Experimental Economics}), partisan
+money burning; Hsee (1996), joint versus separate evaluation; Harsanyi (1977) and
+Goodin (1986), excluding antisocial preferences from social welfare; Acemoglu
+(2003), why inefficient policies persist.
+\normalsize
+
+\clearpage
+\appendix
+\section{Stimuli}
+New cards reuse the 2018 photographs, layout and source line; only the text changes.
+They are generated by \texttt{proposal/make\_stimuli.py}.
+
+\begin{center}
+\begin{tabular}{@{}cc@{}}
+\includegraphics[width=0.44\textwidth]{stimuli/s1_party_2018_7.png} &
+\includegraphics[width=0.44\textwidth]{stimuli/s1_party_none_7.png}\\
+\small 1A: 2018 wording (Democratic respondent, other 7\%) & \small 1A/1B: commission wording\\[0.8em]
+\includegraphics[width=0.44\textwidth]{stimuli/s1_party_none_0.png} &
+\includegraphics[width=0.44\textwidth]{stimuli/s1_month_none_7.png}\\
+\small 1B: other gain 0\% & \small 1C: birth month (odd-month respondent)\\[0.8em]
+\includegraphics[width=0.44\textwidth]{stimuli/s1_race_none_7.png} &
+\\
+\small 1C: race (White respondent) & \\[0.8em]
+\end{tabular}
+\end{center}
+\clearpage
+\begin{center}
+\begin{tabular}{@{}cc@{}}
+\includegraphics[width=0.44\textwidth]{stimuli/s2_start_oppahead_7.png} &
+\includegraphics[width=0.44\textwidth]{stimuli/s2_veil_step1.png}\\
+\small 2B: other side starts ahead & \small 2A: veil, step 1\\[0.8em]
+\includegraphics[width=0.44\textwidth]{stimuli/s2_joint_income.png} &
+\includegraphics[width=0.44\textwidth]{stimuli/s2_highway_fixed.png}\\
+\small 2C: income side by side & \small 2D: highway, financing fixed\\[0.8em]
+\end{tabular}
+\end{center}
+Republican, even-month and Black respondents see the mirror-image text, with their
+own group named first.
+
+\section{Questionnaire}
+\textbf{Before the card (all studies).} Party identification (7-point, with
+leaners); race; ``In which month were you born?'' (12 months, plus prefer not to
+say). Short filler items separate these from the card.
+
+\textbf{After the card (Study 1 and Study 2 income modules), in this order.}
+\begin{enumerate}
+  \item ``How do you feel about this new plan?'' Strongly support / Somewhat support /
+    Neither support nor oppose / Somewhat oppose / Strongly oppose.
+  \item ``Under this plan, how much would the income of [own group] rise?''
+    0\% / 3\% / 5\% / 7\% / Don't know.
+  \item ``And the income of [other group]?'' Same options.
+  \item ``How likely is it that these numbers are accurate?'' Very / Somewhat / Not
+    very / Not at all likely.
+  \item ``Which party do you think is most likely behind this plan?'' Democrats /
+    Republicans / Neither / Not sure.
+\end{enumerate}
+
+\textbf{2A, veil.} Step 1: ``Which plan do you prefer?'' Plan A / Plan B. ``Which
+party do you think Group 1 is?'' Democrats / Republicans / Not sure. Step 2:
+``Group 1 is [own party] voters and Group 2 is [other party] voters. Knowing this,
+which plan do you prefer?'' Plan A / Plan B.
+
+\textbf{2C and 2D, side by side.} ``Which plan do you support?'' [Randomize order.]
+
+\textbf{2E, price list.} ``For each row, which plan do you prefer?'' Rows: Plan A
+([own] 5\%, [other] 7\%) versus Plan B ([own] $x$\%, [other] 3\%), $x$ = 5, 4.5, 4,
+3.5, 3, 2, 1, shown in that order.
+
+\textbf{3A, ultimatum.} ``A computer has proposed how to split \$6 between you and
+another participant, who is a [type]. For each split, choose Accept (you both
+receive these amounts) or Reject (you both receive \$0). One of your decisions may be
+paid.''
+
+\textbf{Debrief (Studies 1 and 2).} ``The plans described in this survey are
+hypothetical and were written by researchers.''
+\end{document}

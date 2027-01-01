@@ -1,0 +1,15 @@
+.DS_Store
+.Rhistory
+.RData
+.Rproj.user/
+data/private/
+renv/library/
+renv/staging/
+ms/*.aux
+ms/*.log
+ms/*.out
+ms/*.bbl
+ms/*.blg
+ms/*.fls
+ms/*.fdb_latexmk
+ms/*.xdv

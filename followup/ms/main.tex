@@ -1,0 +1,190 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{fontspec,unicode-math,booktabs,microtype,graphicx,xcolor}
+\setmainfont{texgyrepagella-regular.otf}[BoldFont=texgyrepagella-bold.otf,ItalicFont=texgyrepagella-italic.otf]
+\setsansfont{texgyreheros-regular.otf}
+\setmonofont{texgyrecursor-regular.otf}
+\setmathfont{texgyrepagella-math.otf}
+\definecolor{fgcolor}{HTML}{333333}
+\usepackage[authoryear,round]{natbib}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\setlength{\emergencystretch}{2em}
+\usepackage{tabularx,titlesec}
+\titleformat{\section}{\Large\bfseries}{\thesection}{0.6em}{}
+\titleformat{\subsection}{\large\bfseries}{\thesubsection}{0.6em}{}
+\setlength{\parskip}{0.4em}
+\setlength{\parindent}{0pt}
+\raggedbottom
+\linespread{1.08}\renewcommand{\arraystretch}{1.13}
+\input{../../tabs/macros.tex}
+\input{numbers.tex}
+\hypersetup{pdftitle={Pareto Partisan? Three follow-up studies},
+pdfauthor={Gaurav Sood and Alexander G. Theodoridis}}
+\title{Pareto Partisan?\\[4pt]\large Three follow-up studies}
+\author{Gaurav Sood \and Alexander G. Theodoridis}
+\date{Working proposal for discussion}
+\begin{document}
+\color{fgcolor}
+\maketitle
+\section*{What would you give up to keep your party ahead?}
+Suppose the average voter in your party would get a 5\% raise under either of two plans. Under one plan, the average voter in the other party would get 3\%. Under the other, that voter would get 7\%. Does your support change? Would you settle for a 4\% raise for your own side to keep the other side at 3\%?
+
+The first question has a precedent. In the 2018 Cooperative Congressional Election Study, \IncomePoolN{} partisans, including leaners, rated one of the two plans. Mean support on a 0--100 scale fell from \IncomePoolBaseline{} to \IncomePoolTreated{} as the other party's gain rose from 3\% to 7\%. The estimated change was \IncomePoolEstimate{} points (95\% confidence interval \IncomePoolCI{}). This comparison tells us how much average support moved. It cannot tell us how many people would sacrifice a point of their own party's raise.
+
+A highway choice in the same study came closer. Of \HighwayPoolN{} partisans who answered, \HighwayPoolCount{} (\HighwayPoolEstimate{}\%) chose the plan that gave both groups of states less money and their own side more than the other. Another \HighwayMissing{} skipped the question. The larger plan also cost more. A voter concerned about spending had a reason to choose the smaller one regardless of which states came out ahead.
+
+\textbf{The benchmark.} If people prefer more for their own side and welcome or ignore extra gains for the other, support should never fall when only the other side gains. If both sides gain strictly more at the same cost, everyone should choose that plan. The comparison concerns the benefits on the page. A larger average raise can conceal individual losses, and a voter who values group standing may feel worse off. Neither exercise establishes a Pareto improvement in individual welfare.
+
+We propose three fresh US samples. Study 1 repeats the income comparison and varies the group labels and source of the plan. Study 2 asks what people will give up in policy choices. Study 3 puts their own money at stake. The only results here come from the 2018 full, unweighted sample. The new studies have yet to be registered or fielded.
+
+\newpage
+\section*{Study 1 \quad Who benefits, and who gets credit?}
+Each adult sees one plan. Their group appears first and gains 5\%. Five responses run from strongly oppose (0) to strongly support (100) in steps of 25. Throughout, the \emph{drop} is mean support at 3\% minus mean support at 7\%. A positive drop means that an extra four percentage points for the other group cost the plan support.
+
+\begin{center}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrr@{}}
+\toprule
+Whose incomes change & Other group's gain & Per cell & Total\\
+\midrule
+Party, original wording & 3\%, 7\% & 400 & 800\\
+Party, commission & 0\%, 3\%, 5\%, 7\% & 400 & 1,600\\
+Birth month, commission & 0\%, 3\%, 5\%, 7\% & 300 & 1,200\\
+Race, White respondents & 3\%, 7\% & 300 & 600\\
+Race, Black respondents & 3\%, 7\% & 150 & 300\\
+\midrule
+Total & & & 4,500\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+\textbf{1A. Replication and credit.} The original wording leaves the author unnamed. The alternative attributes the plan to a nonpartisan commission and says neither party proposed it or will receive credit. Compare the two drops. A smaller drop could reflect reduced electoral concerns, greater trust in the commission, or both. Even a voter who accepts the disclaimer might expect a richer opposition to win more elections.
+
+\textbf{1B. Is equality special?} The commission cells also let us trace support across all four gains. A fall from 0\% to 3\% would occur even while one's own side led. A peak at 5\% would suggest a preference for equal raises. A fall concentrated between 5\% and 7\% would be consistent with dislike of falling behind. Four means cannot uniquely identify a motive. In particular, a mixture of voters with different preferences can generate the same averages.
+
+\textbf{1C. How much do the labels matter?} Inspired by \href{https://doi.org/10.1002/ejsp.2420010202}{Tajfel and colleagues (1971)}, we compare party with an arbitrary grouping, people born in odd versus even months. Compare the drops under commission wording among partisans eligible for both versions. In the race versions, Black and White families start at similar incomes. Report each respondent group's drop separately. The race comparison also changes the unit from voters to families and supplies a baseline, so differences across versions have several possible sources.
+
+\textbf{1D. Inferred authorship.} After support, ask respondents to recall each gain, rate credibility and identify the likely sponsor. Does a 7\% gain for opponents make them seem more likely to have written the plan? These answers can help interpret the treatment. Conditioning on them could undo the balance created by random assignment.
+
+\newpage
+\section*{Study 2 \quad Which trade-offs do voters accept?}
+Assign 3,100 new partisans to one module each. In the paired choices in 2C and 2D, randomize which option appears first. The first two change what a voter knows. The last three ask voters to choose between concrete alternatives.
+
+\textbf{2A. Reveal the labels (600).} Plan A gives Group 1 a 5\% raise and Group 2 a 6\% raise. Plan B gives them 4\% and 3\%. Record the first choice and a guess about Group 1's identity. Then reveal that Group 1 is the respondent's party and ask again. Show all four transitions, including B to A. Among initial A voters, what share switch to B? A before-and-after comparison also picks up reconsideration and the effect of asking for a guess. A group asked twice without a reveal would help separate those explanations.
+
+\textbf{2B. Give the starting incomes (1,000).} Saying one side earns more leaves open whether a larger raise will overtake it. We propose two explicit starting incomes, crossed with a 3\% or 7\% opposing-party gain, with 250 respondents per combination. The amounts below are annual averages after applying the raises.
+
+\begin{center}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Starting incomes, own / other & Own at 5\% & Other at 3\% & Other at 7\%\\
+\midrule
+\$55,000 / \$50,000 & \$57,750 & \$51,500 & \$53,500\\
+\$50,000 / \$55,000 & \$52,500 & \$56,650 & \$58,850\\
+\bottomrule
+\end{tabular*}
+\end{center}
+Compare support drops across the two rows. In the first row, a larger raise for the other party narrows the income gap. In the second, it widens the gap. Neither row changes who finishes ahead. Testing the effect of actually overtaking the other side would require closer starting incomes.
+
+\textbf{2C. Put both plans on screen (300).} Plan A gives own and opposing voters 5\% and 7\%. Plan B gives them 5\% and 3\%. Report the share choosing B. Someone indifferent between the two can also choose B. A choice share and the average rating difference from Study 1 cannot be subtracted to estimate an effect of presentation.
+
+\textbf{2D. Fix highway financing (600).} Smith sends \$11 billion to the respondent's side and \$12 billion to the other. Williams sends \$10 billion and \$9 billion. Both draw on an existing fund. Taxes stay fixed and unused funds cannot be spent elsewhere. Report the Williams share among 300 who see both plans. Separately, compare mean ratings among 150 assigned each plan alone. A difference from 2018 could also reflect the sample or year.
+
+\textbf{2E. Vary the cost (600).} Against A in 2C, offer B with the other side fixed at 3\% and one's own gain falling through 5, 4.5, 4, 3.5, 3, 2 and 1 percent. Below 5\%, B sacrifices gains for both sides. At 3\%, it ties the raises. Below 3\%, it still leaves the other side ahead.
+
+\newpage
+\section*{Study 3 \quad What will participants pay?}
+A voter might approve of a smaller highway plan without believing that a single dollar of personal income is at stake. Here rejecting an offer can cost that voter \$2. Does the same offer draw more rejections when a person from the opposing party stands to collect \$4?
+
+\href{https://doi.org/10.1007/s10683-021-09737-4}{Mill and Morgan (2022)} found that Trump and Clinton supporters destroyed more wealth when paired with an opposing voter. We ask how much of a penalty for being on opposite sides also appears when the two sides differ only in the birth-month label that participants see. \href{https://www.sciencedirect.com/science/article/pii/S0749597885710680}{Blount (1995)} showed why the source of an offer matters. A computer sets each split here, so the partner has no role in proposing an unequal division.
+
+Recruit 1,000 new US partisans, 250 in each combination of party and odd or even birth month. Randomly assign 250 each to a partner from their own party, the other party, their own birth-month group or the other birth-month group. Disclose only the assigned characteristic. Keep that partner throughout both tasks and reveal no payment outcomes until the end.
+
+\textbf{3A. Accept or reject.} Present the seven \$6 splits in random order. Acceptance pays both amounts. Rejection pays both people zero.
+\begin{center}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}
+\toprule
+You & \$1.00 & \$1.50 & \$2.00 & \$2.50 & \$3.00 & \$3.50 & \$4.00\\
+Partner & \$5.00 & \$4.50 & \$4.00 & \$3.50 & \$3.00 & \$2.50 & \$2.00\\
+\bottomrule
+\end{tabular*}
+\end{center}
+For each participant with all four answers, average rejection across the four splits favoring the partner. Compare these averages for other-party and same-party partners. Then subtract the analogous contrast for birth month. A positive difference would show a stronger reaction to party than to this particular arbitrary grouping. Show the equal and favorable splits separately. A penalty even at \$3 each would complicate an explanation based solely on being behind.
+
+\textbf{3B. Pay to reduce the partner's earnings.} Option A gives the participant \$3 and the partner \$4.20. Option B gives the partner \$1.80 and the participant \$3, \$2.70, \$2.40, \$2.10, \$1.80 or \$1.50 in successive rows. At \$2.70 the participant gives up 30 cents to cut the partner's earnings by \$2.40. At \$1.50 the participant would still earn less than the partner. The last row helps distinguish cutting the partner's payment from ending up ahead.
+
+\textbf{Payment.} For each participant draw one of their 13 decisions uniformly. Pay both people in that decision. Each person also appears once as the passive recipient of someone else's decision. The maximum combined payout per draw is \$3 plus \$4.20. Budget up to \$7,200 for 1,000 draws, plus base compensation and platform fees. The review survey makes no payments. Before fielding, verify real matches and reconcile both sides of every payment in a dry run.
+
+\newpage
+\section*{Analysis and precision}
+\textbf{Sampling.} The targets describe online panel samples. Studies 1 and 3 require a birth month. Study 1 stratifies assignment by partisan status and race. Count leaners with their party throughout. Among partisans, hold the composition of party and month cells fixed at 60\% White alone, 20\% Black alone and 20\% remaining respondents. Reserve 20\% of each month and race cell for nonpartisans. Compare party with month using the 240 partisans per month cell. Report race results within each race and restrict comparisons against the party version to partisans of that race. These choices support direct comparisons within the recruited sample. A national estimate would need additional sampling assumptions.
+
+\textbf{Tests to register.} Start with the 2018-wording drop in 1A. Also ask whether naming the commission changes the drop by less than 10 points in either direction, half the historical estimate. Require the entire 90\% confidence interval for the difference in drops to lie inside $(-10,10)$. An interval of $[-3,8]$ passes. An interval of $[-3,11]$ leaves the question open. Equivalence is possible even if both drops vanish. Report each separately.
+
+\begin{center}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrr@{}}
+\toprule
+Planned comparison & Observations per cell & Detectable difference\\
+\midrule
+Party, 7\% versus 3\% & 400 & \PartyMDE{} points\\
+Commission versus original drop & 400 & \CreditMDE{} points\\
+Birth month, partisans only & 240 & \MonthPartisanMDE{} points\\
+Month or White group, full cell & 300 & \MonthMDE{} points\\
+Black group, full cell & 150 & \RaceMDE{} points\\
+Within one starting rank, 7\% versus 3\% & 250 & \StartWithinMDE{} points\\
+Starting incomes, difference in drops & 250 & \StartMDE{} points\\
+Other versus same party, 3A & 250 & \MoneyMDE{} percentage points\\
+Party minus month contrast, 3A & 250 & \MoneyInteractionMDE{} percentage points\\
+\bottomrule
+\end{tabular*}
+\end{center}
+These are normal approximations for 80\% power at a two-sided 5\% level per comparison, assuming complete outcomes, a support standard deviation of 31 and a participant rejection-rate standard deviation of 0.40 (the maximum at mean 0.20). If the true difference in drops is zero, the equivalence test has about \EquivPower{}\% power. The two-sided detection calculation answers a separate question.
+
+\textbf{Repeated choices and missing answers.} For both price lists report the share choosing B at every price, the fraction switching more than once and the fraction never switching. If B is chosen at \$2.70 and A thereafter starting at \$2.40, a single-switch interpretation brackets the sacrifice between 30 and 60 cents. Keep reversals in the row summaries. Use one observation per participant for each contrast. For 3A, bound incomplete scores by filling each missing decision with acceptance or rejection. Show assigned and observed counts, reasons for missing data and bounds for each contrast. Report the main contrasts by assignment regardless of recall or credibility.
+
+\newpage
+\section*{What would change our interpretation?}
+\textbf{Replication comes first.} A precisely estimated zero in the original wording would shift attention to changes since 2018, including differences in who took the survey. A clear drop under both wordings would make a simple story about inferred sponsorship less persuasive. A drop as large for odd and even birth months would make it harder to claim that political loyalties are essential.
+
+\textbf{Policy costs matter.} In trade, \href{https://ideas.repec.org/a/cup/intorg/v71y2017i04p827-850_00.html}{Mutz and Kim (2017)} find that some Americans prefer a policy that helps the United States and hurts the trading partner over one that benefits both. Our strongest policy evidence would come from respondents choosing strictly smaller gains for both groups even when we specify the source of the funds. A useful extension would randomize the presence of the financing sentence among people seeing both plans in 2D. Without that comparison the study measures choices under fixed financing and leaves the effect of the sentence unresolved.
+
+\textbf{Paying out of pocket raises the bar.} Even widespread rejection of a \$2/\$4 split could reflect a preference for equal treatment. The harder result to explain that way would be a higher rejection rate for exactly the same splits with a partner from the opposing party. The experiment cannot distinguish greater generosity toward allies from greater hostility toward opponents without an additional comparison to an otherwise identical partner of unknown affiliation.
+
+\subsection*{Proposed reporting commitments}
+Treat the original support drop, commission equivalence, the Williams majority under fixed financing and the other-party rejection penalty as the four main tests. For a joint claim, report Holm-adjusted $p$-values across the four, using the larger of the two one-sided $p$-values for equivalence. The precision table uses individual tests. Report the 7\%-versus-5\% fall, party versus month difference in drops and both directions of switching after the reveal as secondary comparisons. The remaining patterns are descriptive.
+
+Show unweighted means and 95\% intervals. For Study 3, average the four party-by-month subgroup contrasts with equal weights to account for the small assignment imbalance. For independent groups, combine the estimated variance of each mean using squared contrast weights and Welch's degrees of freedom. For binary shares use Wilson intervals. Report a weighted sensitivity analysis only if a vendor supplies suitable weights. The questionnaire and allocation files specify routing and order. The archived examples that follow show the original visual proposals.
+
+\subsection*{Decisions before fieldwork}
+Choose the panel and confirm quota feasibility, especially the joint party and birth-month matches in Study 3. Decide whether to add the repeat-without-reveal and financing controls. Agree on the equivalence margin, the family of primary tests, how to pay both people if one skips the drawn decision or drops out and the debrief before registering the plan.
+
+\newpage
+\section*{Original examples \quad Income cards}
+These examples preserve the November proposal. The first row changes the attribution while holding gains fixed. The other cards vary the gain or the group label. The working questionnaire gives the current wording.\par
+\newcommand{\card}[2]{\begin{minipage}[t]{0.475\linewidth}
+\centering\includegraphics[width=\linewidth]{../original/stimuli/#1.png}\par
+\small #2\end{minipage}}
+\card{s1_party_2018_7}{1A \quad Original wording}\hfill
+\card{s1_party_none_7}{1A \quad Commission wording}
+
+\medskip
+\card{s1_party_none_0}{1B \quad No gain for the other party}\hfill
+\card{s1_month_none_7}{1C \quad Odd and even birth months}
+
+\medskip
+\card{s1_race_none_7}{1C \quad Similar starting incomes}
+\newpage
+\section*{Original examples \quad Policy choices}
+The first card conceals which party is which. The second illustrates why we propose dollar amounts in 2B. Simply stating who earns more leaves the size of the starting gap to the reader.
+\medskip
+
+\card{s2_veil_step1}{2A \quad Before revealing party labels}\hfill
+\card{s2_start_oppahead_7}{2B \quad Earlier qualitative starting gap}
+
+\bigskip
+\card{s2_joint_income}{2C \quad A choice between raises}\hfill
+\card{s2_highway_fixed}{2D \quad Fixed highway financing}
+\end{document}
